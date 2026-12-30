@@ -12,7 +12,7 @@ export const siteConfig = {
   // Place your CV file in /public and update the path if needed.
   cvPath: "/cv.pdf",
   // Optional: place a profile photo in /public (e.g. /profile.jpg) and set this value.
-  profileImage: "/profile.jfif",
+  profileImage: "/profile.jpg",
   siteUrl: "https://your-domain.vercel.app",
   seo: {
     description:
