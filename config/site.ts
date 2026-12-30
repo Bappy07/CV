@@ -8,7 +8,7 @@ export const siteConfig = {
   email: "mahafuzurrahamanbappy@gmail.com",
   phone: "+8801990618158",
   phoneDisplay: "+880 1990-618158",
-  linkedin: "https://www.linkedin.com/in/your-linkedin-profile",
+  linkedin: "https://www.linkedin.com/feed/",
   // Place your CV file in /public and update the path if needed.
   cvPath: "/cv.pdf",
   // Optional: place a profile photo in /public (e.g. /profile.jpg) and set this value.
