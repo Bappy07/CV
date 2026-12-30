@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fbfcfd;
+  --foreground: #1f2f47;
+  --muted: #5f6f82;
+  --border: #e4e9f0;
+  --surface: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  min-width: 320px;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif), Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    line-height: 1.75;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #3b6ea5;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  ::selection {
+    background: #dbe8f5;
+    color: #162033;
+  }
+
+  section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-20 sm:py-24;
+  }
+
+  .section-label {
+    @apply mb-3 inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-accent;
+  }
+
+  .section-label::before {
+    content: "";
+    @apply inline-block h-px w-8 bg-accent;
+  }
+
+  .section-heading {
+    @apply text-3xl font-semibold tracking-tight text-navy-900 sm:text-4xl;
+  }
+
+  .section-intro {
+    @apply mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg;
+  }
+
+  .card-surface {
+    @apply rounded-xl border border-slate-200/80 bg-white shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-navy-900 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-navy-800 hover:shadow-md focus-visible:outline-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-navy-900/20 bg-white px-6 py-3 text-sm font-semibold text-navy-900 transition-all duration-200 hover:border-navy-900/40 hover:bg-navy-50;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-transparent px-6 py-3 text-sm font-semibold text-navy-800 transition-all duration-200 hover:bg-navy-50;
+  }
+}
+
+/* Subtle reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
