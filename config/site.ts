@@ -5,9 +5,9 @@ export const siteConfig = {
     "Motivated and adaptable graduate with a background in computer science, digital documentation, problem-solving, and academic software projects. Eager to contribute to a professional organization while developing practical workplace experience.",
   location: "Dhaka, Bangladesh",
   // Update these with your actual contact details.
-  email: "your.email@example.com",
-  phone: "+8801XXXXXXXXX",
-  phoneDisplay: "+880 1XXX-XXXXXX",
+  email: "mahafuzurrahamanbappy@gmail.com",
+  phone: "+8801990618158",
+  phoneDisplay: "+880 1990-618158",
   linkedin: "https://www.linkedin.com/in/your-linkedin-profile",
   // Place your CV file in /public and update the path if needed.
   cvPath: "/cv.pdf",
